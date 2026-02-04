@@ -1,0 +1,33 @@
+{
+	"name": "opus",
+	"version": "0.1.0",
+	"description": "AI Coding Agent - Go TUI + TypeScript HTTP Server",
+	"private": true,
+	"workspaces": [
+		"server"
+	],
+	"scripts": {
+		"install:all": "cd server && bun install && cd ../cmd/opus && go mod tidy",
+		"server:dev": "cd server && bun run dev",
+		"server:build": "cd server && bun run build",
+		"server:start": "cd server && bun run start",
+		"client:build": "cd cmd/opus && go build .",
+		"client:run": "cd cmd/opus && go run .",
+		"dev": "echo 'Run server:dev in one terminal, client:run in another'",
+		"build": "npm run server:build && npm run client:build"
+	},
+	"keywords": [
+		"ai",
+		"agent",
+		"coding",
+		"cli",
+		"tui",
+		"go",
+		"typescript"
+	],
+	"author": "",
+	"license": "MIT",
+	"engines": {
+		"node": ">=20.0.0"
+	}
+}
